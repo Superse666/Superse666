@@ -6,7 +6,7 @@
 
 专注安全工具研发、高并发后端系统与边缘感知工程，关注协议安全边界、数据一致性及可复现的工程性能调优。
 
-- **GitHub**：[github.com/Superse666](https://github.com/Superse666) · **Release**：[phishprobe v0.1.0](https://github.com/Superse666/phishprobe/releases/tag/v0.1.0) · **Email**：[superse666@outlook.com](mailto:superse666@outlook.com)
+- **GitHub**：[github.com/Superse666](https://github.com/Superse666) · **Release**：[phishprobe v0.1.0](https://github.com/Superse666/phishprobe/releases/tag/v0.1.0) · **Email**：[16632804610@163.com](mailto:16632804610@163.com)
 
 ---
 
@@ -103,4 +103,4 @@
 
 求职与研究意向：**网络安全研发 / 后端开发 / AI 工程实习**
 
-如有项目交流或实习机会，欢迎邮件联系：[superse666@outlook.com](mailto:superse666@outlook.com)
+如有项目交流或实习机会，欢迎邮件联系：[16632804610@163.com](mailto:16632804610@163.com)
