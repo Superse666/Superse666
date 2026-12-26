@@ -12,7 +12,7 @@
 
 <p align="left">
   <a href="mailto:superse666@outlook.com"><img src="https://img.shields.io/badge/Email-superse666%40outlook.com-0F766E?style=flat-square&labelColor=1F2937" alt="Email" /></a>
-  <a href="https://github.com/Superse666/phishprobe/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Flagship-phishprobe%20v0.1.0-10B981?style=flat-square&logo=rust&logoColor=white&labelColor=1F2937" alt="Flagship Release" /></a>
+  <a href="https://github.com/Superse666/phishprobe/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Flagship-phishprobe%20v0.1.0-0F766E?style=flat-square&logo=rust&logoColor=white&labelColor=1F2937" alt="Flagship Release" /></a>
   <img src="https://img.shields.io/badge/Focus-Security%20%26%20Systems-374151?style=flat-square&labelColor=1F2937" alt="Focus" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Internship-0F766E?style=flat-square&labelColor=1F2937" alt="Status" />
 </p>
@@ -24,7 +24,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/Superse666/phishprobe"><img src="./assets/icons/phishprobe.png" alt="phishprobe" width="59" height="52" align="left" /></a>
       <strong><a href="https://github.com/Superse666/phishprobe">phishprobe</a></strong>&nbsp; <code>Public · Rust</code><br />
-      <sub>单文件异步 URL 威胁体检与中文/高校反钓鱼取证引擎，内置抗 SSRF IP Pinning、原生 <code>rustls</code> 证书链审计与 MCP stdio 服务。</sub><br /><br />
+      <sub>单文件异步 URL 威胁体检与中文/高校反钓鱼引擎，支持抗 SSRF IP Pinning、<code>rustls</code> 审计与 MCP。</sub><br /><br />
       <code>13,535 URLs/s</code> · <code>SSRF 5/5 拦截</code> · <a href="https://github.com/Superse666/phishprobe/releases/tag/v0.1.0"><code>v0.1.0</code></a>
     </td>
     <td width="50%" valign="top">
@@ -38,7 +38,7 @@
     <td width="50%" valign="top">
       <img src="./assets/icons/kuaidi-station-pro.png" alt="kuaidi-station-pro" width="59" height="52" align="left" />
       <strong>kuaidi-station-pro</strong>&nbsp; <code>Private · Full-Stack</code><br />
-      <sub>驿站台社区快递全栈运营与安全审计平台，落地 17 张规范化表、Fernet+HMAC 密文检索、SHA-256 审计哈希链与双端工作台。</sub><br /><br />
+      <sub>驿站台社区快递全栈运营与审计平台，落地 17 表建模、Fernet+HMAC 密文检索与 SHA-256 哈希链。</sub><br /><br />
       <code>807x 点查提速</code> · <code>React 19 + FastAPI + MySQL 8</code>
     </td>
     <td width="50%" valign="top">
@@ -54,24 +54,24 @@
 
 <table>
   <tr>
-    <th align="left" width="56%">Technical Stack</th>
-    <th align="left" width="44%">Honors &amp; Competitions</th>
+    <th align="left" width="55%">Technical Stack</th>
+    <th align="left" width="45%">Honors &amp; Competitions</th>
   </tr>
   <tr>
     <td valign="top">
       <p>
-        <strong>Security</strong> &nbsp;<code>Rust</code> (<code>Tokio</code> / <code>rustls</code>) · SSRF &amp; TLS Audit · Cryptography · <code>Linux</code><br />
-        <strong>Backend</strong> &nbsp;<code>Python</code> (<code>FastAPI</code>) · <code>Java</code> / <code>Kotlin</code> · <code>MySQL 8.0</code> · <code>Docker Compose</code><br />
+        <strong>Security</strong> &nbsp;<code>Rust</code> · <code>Tokio / rustls</code> · SSRF &amp; TLS Audit · <code>Linux</code><br />
+        <strong>Backend</strong> &nbsp;<code>Python</code> (<code>FastAPI</code>) · <code>Java / Kotlin</code> · <code>MySQL 8</code> · <code>Docker</code><br />
         <strong>Frontend</strong> &nbsp;<code>TypeScript</code> · <code>React 19</code> · <code>Vite</code> · Design Systems<br />
-        <strong>Edge / CV</strong> &nbsp;<code>C++</code> · <code>ROS2 Humble</code> / <code>Nav2</code> · <code>OpenCV</code> · <code>RISC-V Linux</code>
+        <strong>Edge / CV</strong> &nbsp;<code>C++</code> · <code>ROS2 / Nav2</code> · <code>OpenCV</code> · <code>RISC-V Linux</code>
       </p>
     </td>
     <td valign="top">
       <p>
-        <strong>省二等奖</strong> · 第 21 届全国大学生智能汽车竞赛（RISC-V 室外组）<br />
-        <strong>安全卫士</strong> · 第六届“长城杯”网络安全大赛暨京津冀蒙竞赛<br />
+        <strong>省二等奖</strong> · 第 21 届智能汽车竞赛（RISC-V 组）<br />
+        <strong>安全卫士</strong> · 第六届“长城杯”网络安全大赛<br />
         <strong>省三等奖</strong> · 第十七届全国大学生数学竞赛<br />
-        <strong>校级奖励</strong> · 华北电力大学成绩优秀奖学金 · CET-6
+        <strong>校级奖励</strong> · 华北电力大学优秀奖学金 · CET-6
       </p>
     </td>
   </tr>
