@@ -1,47 +1,106 @@
-<img src="https://cdn.jsdelivr.net/gh/Superse666/Superse666@main/assets/mark-s.webp" alt="Superse666" width="68" height="68" align="right" />
+<img src="https://cdn.jsdelivr.net/gh/Superse666/Superse666@main/assets/mark-s.webp" alt="Superse666" width="56" height="56" align="right" />
 
-### Hi, I'm Superse666
+# Superse666
 
-华北电力大学网络空间安全本科在读，平时折腾安全工具、后端系统，也顺手写点解决日常痛点的小插件。
+**华北电力大学 · 计算机系 · 网络空间安全（本科，2024 – 2028）**
 
-写代码比较在意真实边界和细节——比如 URL 扫描器不能自己先被 SSRF 打穿，写 SQL 时切输入法不该打断正在敲的拼音。
+专注安全工具研发、高并发后端系统与边缘感知工程，关注协议安全边界、数据一致性及可复现的工程性能调优。
 
-<p>
-  <samp>
-    <a href="https://github.com/Superse666?tab=repositories">repositories</a> &nbsp;·&nbsp;
-    <a href="https://github.com/Superse666/phishprobe/releases/tag/v0.1.0">phishprobe v0.1.0</a> &nbsp;·&nbsp;
-    <a href="mailto:superse666@outlook.com">superse666@outlook.com</a>
-  </samp>
-</p>
+- **GitHub**：[github.com/Superse666](https://github.com/Superse666) · **Release**：[phishprobe v0.1.0](https://github.com/Superse666/phishprobe/releases/tag/v0.1.0) · **Email**：[superse666@outlook.com](mailto:superse666@outlook.com)
 
 ---
 
-#### Open Source
+## 核心工程项目
 
-<p>
-  <a href="https://github.com/Superse666/phishprobe"><img src="https://cdn.jsdelivr.net/gh/Superse666/Superse666@main/assets/icons/phishprobe.webp" alt="phishprobe" width="56" height="50" align="left" /></a>
-  <strong><a href="https://github.com/Superse666/phishprobe">phishprobe</a></strong> &nbsp;<code>Rust</code><br />
-  <sub>单文件异步 URL 威胁体检与中文反钓鱼工具。用 tokio + rustls 补全了抗 SSRF 的 DNS 全记录校验、IP Pinning 与逐跳重检，内置高校和常见品牌规则库，并带一个 stdio MCP Server。</sub>
-</p>
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="20%">项目</th>
+      <th align="left" width="16%">技术栈 / 属性</th>
+      <th align="left" width="40%">核心技术实现</th>
+      <th align="left" width="24%">关键验证结果</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/Superse666/phishprobe"><strong>phishprobe</strong></a></td>
+      <td>Rust<br /><sub>Public</sub></td>
+      <td>单文件异步 URL 威胁体检与中文/高校反钓鱼引擎；实现自主 DNS 全记录校验、IP Pinning 抗 SSRF、原生 <code>rustls</code> X.509 证书链审计与标准 <code>stdio</code> MCP Server</td>
+      <td>离线吞吐 <strong>13,535 URLs/s</strong>；SSRF 拦截 <strong>5/5</strong>；零依赖 7.19&nbsp;MB 单文件发布</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Superse666/datagrip-ime-switcher"><strong>datagrip-ime-switcher</strong></a></td>
+      <td>Kotlin<br /><sub>Public</sub></td>
+      <td>DataGrip / IntelliJ SQL 编辑器中英文输入法自动切换插件；手写多方言 SQL 词法状态机，支持 120ms 边界防抖、拼音组词态保护与后台异步非阻塞切换</td>
+      <td>覆盖主流 SQL 引号与注释边界用例；GitHub Actions 自动单测与发版</td>
+    </tr>
+    <tr>
+      <td><strong>驿站台 v2.0</strong></td>
+      <td>React&nbsp;19 / FastAPI / MySQL&nbsp;8<br /><sub>Private</sub></td>
+      <td>社区快递驿站全栈运营与安全审计平台；17 张规范化表设计，落地 Fernet + HMAC 密文索引、SHA-256 串签审计链、RBAC 权限隔离与原子发号机制</td>
+      <td>101 万+ 流水实测点查 <strong>363ms → 0.45ms</strong>（807×）；主包体积压缩 68.7%</td>
+    </tr>
+    <tr>
+      <td><strong>RISC-V 无人车视觉与导航</strong></td>
+      <td>C++ / Python / ROS2<br /><sub>Competition</sub></td>
+      <td>基于 SpacemiT K1 与 ROS2 Humble 的自主导航系统；落地过曝白芯优先的抗反光红绿灯检测、单目节距测距、行为树降噪调优与 5 轮真机回归排障</td>
+      <td>第 21 届智能汽车竞赛 <strong>省级二等奖</strong>；单次运行日志由 3.3&nbsp;MB 降至数十 KB</td>
+    </tr>
+  </tbody>
+</table>
 
-<p>
-  <a href="https://github.com/Superse666/datagrip-ime-switcher"><img src="https://cdn.jsdelivr.net/gh/Superse666/Superse666@main/assets/icons/datagrip-ime-switcher.webp" alt="datagrip-ime-switcher" width="56" height="50" align="left" /></a>
-  <strong><a href="https://github.com/Superse666/datagrip-ime-switcher">datagrip-ime-switcher</a></strong> &nbsp;<code>Kotlin</code><br />
-  <sub>DataGrip / JetBrains 的 SQL 输入法自动切换插件。为了解决 Windows 下写 SQL 频繁手切中英文的痛点，手写了一套兼容多方言的词法状态机：进字符串或注释切中文，出来切英文且不打断拼音组词。</sub>
-</p>
+<details>
+<summary>其他个人工程实验（Private）</summary>
 
-#### Other Things I've Built
+- **lucky-cast**：基于 Godot 4.4 / GDScript 开发的转盘召唤守城 Roguelite 原型，实践回合状态机与资源数据驱动架构。
+- **crispy-tile**：轻量化 H5 / 微信小游戏消除项目（JavaScript），实践层级遮挡判定与轻量动画管线。
 
-- **驿站台** <sup>Private</sup> — React 19 + FastAPI + MySQL 8 重构的社区快递驿站运营与审计平台，重点折腾了 Fernet + HMAC 密文检索、SHA-256 防篡改审计链和百万级流水表慢查优化。
-- **RISC-V 无人车视觉与导航** — 在 SpacemiT K1 + ROS2 Humble 上调通了抗地砖反光的红绿灯检测、单目测距和 Nav2 行为树降噪（第 21 届全国智能汽车竞赛省二等奖）。
-- **Side Projects** <sup>Private</sup> — 偶尔写点小游戏换换脑子：Godot 4 转盘守城 Roguelite（lucky-cast）和 H5 消除（crispy-tile）。
-
-#### Toolbox
-
-- **常用语言**：Rust、Python、Kotlin、TypeScript，也写 C++ 和 Java
-- **平时在用**：Tokio / rustls、FastAPI、React、MySQL 8、Linux、Docker、ROS2、OpenCV
-- **近期关注**：安全工具工程化、高并发与数据库调优、AI Agent 安全边界
+</details>
 
 ---
 
-<sub>平时也打 CTF（第六届“长城杯”安全卫士）。如果你对这些项目感兴趣，或有安全研发 / 后端实习机会，欢迎邮件联系 <a href="mailto:superse666@outlook.com">superse666@outlook.com</a>。</sub>
+## 技术栈
+
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="16%">方向</th>
+      <th align="left" width="84%">技术与工程实践</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>安全与系统</strong></td>
+      <td>Rust（Tokio / rustls）、抗 SSRF 与 DNS Rebinding、X.509 证书链审计、密码学工程（Fernet / HMAC / SHA-256 哈希链）、Linux</td>
+    </tr>
+    <tr>
+      <td><strong>后端与数据</strong></td>
+      <td>Python（FastAPI）、Java、Kotlin、MySQL 8.0（事务锁、原子发号、<code>EXPLAIN ANALYZE</code> 索引调优）、Docker Compose</td>
+    </tr>
+    <tr>
+      <td><strong>前端与工程</strong></td>
+      <td>TypeScript、React 19、Vite、路由懒加载与分包优化、GitHub Actions CI/CD</td>
+    </tr>
+    <tr>
+      <td><strong>边缘与视觉</strong></td>
+      <td>C++、ROS2 Humble / Nav2、OpenCV、RISC-V Linux 算力调度与多传感器联调</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## 竞赛与荣誉
+
+- **2026** · 第 21 届全国大学生智能汽车竞赛（室外赛项三）— **省级二等奖**
+- **2026** · 第六届“长城杯”网络安全大赛暨京津冀蒙网络安全技能竞赛 — **“安全卫士”称号**
+- **2025** · 第十七届全国大学生数学竞赛 — **省级三等奖**
+- **在校期间** · 华北电力大学成绩优秀奖学金 · CET-6
+
+---
+
+## 联系与意向
+
+求职与研究意向：**网络安全研发 / 后端开发 / AI 工程实习**
+
+如有项目交流或实习机会，欢迎邮件联系：[superse666@outlook.com](mailto:superse666@outlook.com)
